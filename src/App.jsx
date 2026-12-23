@@ -8,7 +8,6 @@ import LoginPage from './pages/LoginPage';
 import MyLoansPage from './pages/MyLoansPage';
 import NotFoundPage from './pages/NotFoundPage';
 import SignupPage from './pages/SignupPage';
-import XssLab from './pages/XssLab';
 
 export default function App() {
   return (
@@ -21,7 +20,6 @@ export default function App() {
         <Route path="loans" element={<RequireAuth><MyLoansPage /></RequireAuth>} />
         <Route path="login" element={<LoginPage />} />
         <Route path="signup" element={<SignupPage />} />
-        <Route path="xss" element={<XssLab />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
